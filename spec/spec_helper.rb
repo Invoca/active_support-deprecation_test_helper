@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require_relative "simplecov_helper"
 require "bundler/setup"
 require "active_support/deprecation_test_helper"
 require "pry"

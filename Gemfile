@@ -15,3 +15,5 @@ gem 'pry-byebug'
 gem "rake",                  "~> 13.0"
 gem "rspec",                 "~> 3.0"
 gem "rspec_junit_formatter", "~> 0.4"
+gem "simplecov",             "~> 0.22"
+gem "simplecov-lcov",        "~> 0.8"
